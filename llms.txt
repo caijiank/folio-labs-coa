@@ -26,3 +26,5 @@ A record title can include several components. Counting those names separately w
 
 - [English record index](https://evolvebiopeptides.top/docs/records.md): Read the published labels and available page links.
 - [Site home](https://evolvebiopeptides.top/): Open the interactive archive.
+
+- [Bacteriostatic Water pH and Peptide Reconstitution](https://evolvebiopeptides.top/guides/bacteriostatic-water-ph-and-peptide-reconstitution/): Read a diluent label, distinguish a specification from a measured pH and see what a clear peptide vial can tell you about stability.
